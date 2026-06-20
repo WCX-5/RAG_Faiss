@@ -1,0 +1,32 @@
+# Python虚拟环境
+.venv/
+venv/
+env/
+
+# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Faiss向量库缓存、临时文件
+*.faiss
+*.index
+*.pkl
+*.npy
+
+# PDF、临时文件
+*.pdf
+*.tmp
+*.log
+
+# IDEA/PyCharm配置
+.idea/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
