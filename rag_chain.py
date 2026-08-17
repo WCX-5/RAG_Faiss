@@ -8,7 +8,7 @@ import warnings
 warnings.filterwarnings("ignore")
 
 # ===================== 在这里填写你的新 KEY =====================
-os.environ["DASHSCOPE_API_KEY"] = ""
+os.environ["DASHSCOPE_API_KEY"] = "sk-9d9f6248986a4d3897fc9a62ad7ff2eb"
 # ===============================================================
 
 llm = Tongyi(
